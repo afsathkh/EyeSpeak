@@ -1,0 +1,7 @@
+# Compatible Python runtime dependencies. The Face Landmarker .task asset is optional;
+# download it with download_face_landmarker.py to use the Tasks backend (Mesh fallback otherwise).
+numpy>=1.24,<2.0
+opencv-python>=4.8,<4.12
+mediapipe==0.10.21
+pyttsx3>=2.90,<3.0
+Pillow>=9.5,<12
